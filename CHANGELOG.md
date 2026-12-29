@@ -1,4 +1,7 @@
 # CHANGELOG
+### 1.4.2 (2026-12-29)
+- Fix: AMS2 Same Category Colors
+
 ### 1.4.1 (2026-12-29)
 - Fix: AMS2 Same Category Colors
 
